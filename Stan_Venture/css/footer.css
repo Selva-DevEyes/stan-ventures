@@ -1,0 +1,152 @@
+footer{
+       background: linear-gradient(0deg, #0A0A0B, #0A0A0B),
+    radial-gradient(106.85% 283.88% at 100% -4950%, #1E40AF 0%, rgba(30, 64, 175, 0) 40%); 
+}
+
+footer .email-row{
+    max-width: 1440px;
+    margin: auto;
+    padding: 80px 80px 60px 80px;
+    text-align: center;
+}
+
+#footer-section{
+    border-bottom: 1px solid #FFFFFF0D;
+}
+
+footer .email-row form{
+    background: #18181B80;
+    border: 1px solid #FFFFFF1A;
+    padding: 8px ;
+    border-radius: 16px;
+    width: 530px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+
+footer .email-row form input{
+    background: transparent;
+    height: 60px;
+    padding: 3px 8px;
+    border: none;
+    outline: none;
+}
+
+footer .email-row form button{
+    background: var(--white-color);
+    border: none;
+    border-radius: 52px;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+}    
+
+footer .email-row h2{
+    color: var(--white-color);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 54px;
+}
+
+footer .email-row p{
+    color: #9F9FA9;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    width: 45%;
+    margin: auto;
+    margin: 20px auto;
+}
+
+footer .footer-row{
+    max-width: 1440px;
+    margin: auto;
+    padding: 30px 80px 10px 80px;
+}
+
+#slogan{
+    color: #52525C;
+    font-size: 12px;
+}
+
+.footer-box{
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-box img{
+    width: 118px;
+}
+
+.footer-box ul{
+    
+}
+
+.footer-box ul li{
+    list-style: none;
+    float: left;
+    margin: 0 10px;
+}
+
+.footer-box ul li a{
+    font-family: "Segoe UI";
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #9F9FA9;
+}
+
+.footer-box ul li a:hover{
+    color: var(--primary-light);
+}
+
+.footer-box p{
+    color: #52525C;
+    font-size: 14px;
+}
+
+@media screen and (max-width: 768px){
+    footer .email-row {
+        padding: 40px 20px 20px 20px;
+        text-align: left;
+    }
+
+    footer .email-row h2{
+        font-size: 28px;
+    }
+
+    footer .email-row p {
+        font-size: 16px;
+        width: 100%;
+        margin: 5px 0 20px 0; 
+    }
+
+    footer .email-row form {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    footer .email-row form button {
+        padding: 12px 24px;
+    }
+
+    footer .footer-row {
+        padding: 20px;
+    }
+
+    .footer-box {
+        flex-direction: column;
+    }
+
+    .footer-box ul {
+        margin: 10px 0;
+    }
+
+    .footer-box ul li {
+        float: none;
+        margin: 0;
+    }
+}

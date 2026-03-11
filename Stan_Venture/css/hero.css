@@ -1,0 +1,224 @@
+.hero-section{
+    background: url('../img/hero-bg.png') no-repeat top center/cover; 
+    padding: 150px 0 30px 0;}
+
+.hero-container{
+    text-align: center;
+}
+
+.hero-announcement{
+    background-color: #FFFFFF0D;
+    width: fit-content;
+    margin: auto;
+    font-size: 14px;
+    font-weight: 600;
+    color: #D4D4D8;
+    padding: 6px 15px;
+    border-radius: 24px;
+    border: 1px solid #FFFFFF1A;
+    display: flex;
+    gap: 10px;
+}
+
+.green-dot{
+    background-color:#00C950;
+    width: 8px;
+    height: 8px;
+    border-radius: 50px;
+    margin: auto;
+}
+
+.hero-section h1{
+    color: var(--white-color);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.hero-section h1 span{
+    font-size: 96px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    line-height: 95px;
+    background: linear-gradient(90deg, #51A2FF 0%, #BEDBFF 50%, #FFFFFF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-container p{
+    width: 44%;
+    margin: auto;
+    font-size: 20px;
+    color: #9F9FA9;
+}
+
+.hero-cta{
+    display: flex;
+    justify-content: center;
+    margin-top: 35px;
+    gap: 20px;
+}
+
+.btn-white{
+    background-color: var(--white-color);
+    color: var(--black-color);
+}
+
+.btn-white:hover{
+    background-color: #ffffffc3;
+}
+
+.btn-hero{
+    background-color: #FFFFFF0D;
+    color: var(--white-color);
+    border: 1px solid #FFFFFF1A !important; 
+}
+
+.btn-hero:hover{
+    background-color: #ffffff1f;
+}
+
+.btn-white, .btn-hero {
+    border: none;
+    padding: 16px 24px;
+    border-radius: 50px;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-white img, .btn-hero img{
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    object-position: center;
+    margin: auto;
+}
+
+.btn-white:hover, .btn-hero:hover{
+    vertical-align: middle;
+}
+
+.hero-overlay-container{
+    background-color: #18181B0D;
+    backdrop-filter: blur(80px);
+    filter: drop-shadow(5px 5px 10px #1C398E33); 
+    border: 1px solid #FFFFFF1A;
+    max-width: 1152px;
+    margin: 50px auto 30px auto;
+    border-radius: 16px;
+    padding: 30px 0 0 0;
+    position: relative;
+}
+
+.hero-overlay-container img{
+    width: 654px;
+    margin: auto;
+    display: flex;
+}
+
+.hero-overlay-container img:nth-child(2){
+    width: 220px;
+    position: absolute;
+    top: 80px;
+    right: 12%;
+    animation-name: moving;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+}
+
+@keyframes moving {
+    0%{
+        right: 0%;
+        transform: translateX(0);
+    }
+    100%{
+        right: calc(12% - 0px);
+    }
+}
+
+.hero-testimonials{
+    max-width: 1040px;
+    margin: 50px auto;
+}
+
+.hero-testimonials p{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.hero-testimonial-images{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-testimonials img{
+    width: 145px;
+}
+
+@media screen and (max-width: 768px){
+
+    .hero-section{
+        padding: 135px 20px 30px 20px;
+    }
+    .hero-section h1, .hero-section h1 span{
+        font-size: 42px;
+        line-height: 1.2;
+        gap: 0px;
+    }
+
+    .hero-section h1{
+        margin: 20px 0 10px 0;
+    }
+
+    .hero-container p {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .hero-cta {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .hero-cta a{
+        width: fit-content;
+        font-size: 14px;
+        margin: auto;
+    }
+
+    .hero-overlay-container img{
+        width: 100%;
+        margin: auto;
+        display: flex;
+    }
+
+    .hero-testimonial-images{
+        flex-wrap: wrap;
+    }
+    
+    .hero-overlay-container{
+        padding: 0;
+        margin: 25px auto 0px auto;
+    }
+
+    .hero-testimonials {
+        max-width: 1040px;
+        margin: 24px auto;
+    }
+
+    .hero-testimonial-images{
+        gap: 20px;
+    }
+
+
+}

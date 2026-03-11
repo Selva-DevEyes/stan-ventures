@@ -1,0 +1,143 @@
+.results-section{
+    background: linear-gradient(180deg, #FAFAFA 0%, #FFFFFF 100%);
+    border-bottom: 1px solid #F4F4F5;
+    padding: 96px 80px;
+}
+
+.results-section h2{
+    color: var(--primary-dark);
+}
+
+.results-intro p{
+    margin-top: 12px;
+    color: #71717B;
+}
+
+.results, .process{
+    max-width: 1440px;
+    margin: auto;
+}
+
+.results-row{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 32px;
+    margin-top: 50px;
+}
+
+.results-box img{
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+.results-info{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.results-contents h4, .results-contents span{
+    font-family: "Montserrat", "sans-serif";
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 28px;
+    text-align: left;
+}
+
+.results-box p{
+    font-family: "Roboto", "sans-serif";;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0.3px;
+    text-align: left;
+    margin-top: 8px;
+}
+
+.results-box p:nth-child(2), .results-contents span{
+    text-align: right;
+    display: block;
+}
+
+.results-contents span{
+    color: #18181B;
+    font-size: 24px;
+}
+
+@media screen and (max-width: 768px){
+    .results-section{
+       padding: 0 20px 40px 20px;
+    }
+
+    .results-row{
+        flex-direction: column;
+    }
+
+    .results-info {
+      flex-direction: column;
+    }
+
+    .results-box p:nth-child(2), .results-contents span{
+        text-align: left;
+    }
+
+    .results {
+        margin-top: 30px;
+    }
+
+}
+
+.process{
+    padding: 80px 0;
+}
+
+.process h2 span{
+    color: var(--primary-light);
+    font-size: 60px;
+    line-height: 1;
+}
+
+.process .process-row{
+    display: flex;
+    flex-direction: row;
+    margin-top: 50px;
+    gap: 15px;
+}
+
+.process-info{
+    margin-top: 20px;
+}
+
+.process-box img{
+    width: 96px;
+    height: 96px;
+    object-fit: contain;
+}
+
+.process-box .seperator{
+    background: #E4E4E7;
+    width: 95%;
+    height: 1px;
+    margin-top: -10px;
+}
+
+@media screen and (max-width: 768px) {
+    .process {
+        padding: 20px 0;
+    }
+
+    .process h2, .process span {
+        font-size: 28px;
+        line-height: 0;
+    }
+
+    .process h2 span {
+        line-height: 40px;
+    }
+
+    .process .process-row {
+        margin-top: 20px;
+        flex-direction: column;
+    }
+}

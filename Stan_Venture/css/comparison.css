@@ -1,0 +1,87 @@
+.comparison-section{
+    padding: 80px 20px;
+    max-width: 1440px;
+    margin: auto;
+}
+
+.comparison-section h2{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+table{
+    margin: auto;
+    border: 1px solid #E4E4E7;
+    border-radius:  24px;
+    width: 846px;
+}
+
+table th{
+    border-bottom: 1px solid #E4E4E7;
+    padding: 20px;
+    font-size: 16px;
+    font-family: "Montserrat", "sans-serif";
+    font-weight: 600;
+    color: #9F9FA9;
+    text-transform: uppercase;
+}
+
+.table-head{
+    color: #18181B !important;
+    font-weight: 700;
+    color: #9F9FA9;
+}
+
+table td{
+    padding: 16px;
+    font-size: 16px;
+    font-family: "Montserrat", "sans-serif";
+    font-weight: 600;
+    color: #3F3F46;
+    width: 33.3%;
+}
+
+table td img{
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    margin: auto;
+    display: block;
+}
+
+@media screen and (max-width: 768px) {
+
+    .comparison-section {
+        padding: 0px 20px;
+    }
+
+    table{
+        width: 100%;
+    }
+
+    table tr td{
+        padding: 10px;
+    }
+    
+    table tr th{
+        padding: 10px;
+    }
+
+    table tr td:nth-child(1){
+        width: 45%
+    }
+    
+    table tr td:nth-child(2){
+        width: 40%
+    }
+
+    table tr td:nth-child(3){
+        width: 15%
+    }
+
+    .comparison-section h2 {
+        margin-bottom: 20px;
+        line-height: 1.2;
+    }
+
+}

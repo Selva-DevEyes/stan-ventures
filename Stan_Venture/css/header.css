@@ -1,0 +1,158 @@
+header{
+    background-color: #18181B4D;
+    border-radius: 102px;
+    min-width: 1040px;
+    padding: 12px 48px;
+    margin: 35px auto;
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+header .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+header img{
+    width: 118px;
+}
+
+header nav ul li{
+    float: left;
+    list-style: none;
+    margin: 0 12px;
+}
+
+.mobile-nav ul li{
+    list-style: none;
+    margin: 0 12px;
+}
+
+header nav ul li a, .mobile-nav ul li a{
+    text-decoration: none;
+    font-size: 14px;
+    color: var(--white-color);
+}
+
+header nav ul li.dropdown{
+    position: relative;
+}
+
+header nav ul li.dropdown:hover .fa-angle-up{
+    rotate: 180deg;
+    transition: rotate 0.2s;
+    color: var(--white-color);
+    vertical-align: middle;
+}
+
+header nav ul li.dropdown ul{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: var(--primary-dark);
+    padding: 10px 0;
+    border-radius: 8px;
+    width: 188px;
+}
+
+header nav ul li.dropdown:hover ul{
+    display: block;
+}
+
+header nav ul li.dropdown ul li{
+    padding: 5px 12px;
+}
+
+header nav ul li.dropdown ul li a{
+    color: var(--white-color);
+    text-decoration: none;
+}
+
+header nav ul li.dropdown ul li a:hover, header nav ul li a:hover{
+    color: var(--primary-light);
+}
+
+header button{
+    background-color: var(--primary-light);
+    color: var(--white-color);
+    border: none;
+    padding: 8px 24px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+header button:hover{
+    background-color: var(--white-color);
+    transition: background-color 0.3s;
+}
+
+header button a{
+    color: var(--white-color);
+    text-decoration: none;
+}
+
+header button:hover a{
+    color: var(--primary-light);
+}
+
+.mobile-menu , .mobile-nav{
+    display: none;
+}
+
+@media (max-width: 768px){
+    header{
+        padding: 12px 20px;
+        margin: 20px auto;
+        min-width: 100%;
+    }
+
+    header .container{
+        gap: 12px;
+    }
+
+    header nav ul{
+        display: none;
+    }
+
+    header .container > button{
+        display: none;
+    }
+
+    .mobile-menu{
+        display: flex !important;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    header .mobile-menu span{
+        display: inline-block;
+        width: 24px;
+        height: 3px;
+        background-color: var(--white-color);
+    }
+
+    header .mobile-menu:hover ~ .mobile-nav{       
+        display: block !important; 
+        position: absolute;
+        top:50px;
+        right: 20px;
+        background-color: var(--primary-dark);
+        padding: 10px 10px;
+        border-radius: 8px;
+    }
+
+    .mobile-nav .dropdown ul{
+        display: none;
+    }
+
+    .mobile-nav .dropdown:hover ul{
+        display: block;
+    }
+
+}
